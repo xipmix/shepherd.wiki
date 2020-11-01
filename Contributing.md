@@ -37,6 +37,15 @@ git branch -m fork master
 git push -u origin master
 ```
 
-1. Later changes - you should be able to follow the normal github flow.
-
+1. What about later changes? Unfortunately the github web ui does not support
+   the normal fork/branch/pull-request flow, though this has been requested
+   (e.g. https://github.community/t/how-to-fork-a-wiki-and-send-a-pr/2006).
+   Instead you will have to ask for PRs to be pulled from the command line
+   by the shepherd maintainers. That would go something like:
+```
+git remote add https://github.com/<Contributor>/shepherd.wiki.git pr991
+git fetch pr991
+git merge pr991/<topicbranchname>
+git remote remove pr991
+```
 
