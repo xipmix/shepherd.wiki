@@ -43,6 +43,7 @@ git push -u origin master
    Instead you will have to ask for PRs to be pulled from the command line
    by the shepherd maintainers. That would go something like:
 ```
+cd shepherd.wiki
 git remote add https://github.com/<Contributor>/shepherd.wiki.git pr991
 git fetch pr991
 git merge pr991/<topicbranchname>
