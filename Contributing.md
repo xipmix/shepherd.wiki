@@ -44,9 +44,12 @@ git push -u origin master
    by the shepherd maintainers. That would go something like:
 ```
 cd shepherd.wiki
+git checkout master
 git remote add https://github.com/<Contributor>/shepherd.wiki.git pr991
 git fetch pr991
-git merge pr991/<topicbranchname>
+git merge --squash pr991/<topicbranchname>
+git commit -m"Wiki update from <Contributor> - <description>"
 git remote remove pr991
+git push origin master
 ```
 
