@@ -28,6 +28,8 @@ Feel free to join our mailing list at http://groups.google.com/group/shepherd-li
 
 Absolutely. Shepherd is a community project and is the result of countless contributors. If you wish to enhance some functionality within Shepherd (e.g. write a new postprocessor), implement some new fancy reconciling logic, implement a new grabber or just help out in answering questions or contributing to Wiki documentation, feel free to help!
 
+See also [Contributing](Contributing).
+
 ### Which operating systems does Shepherd support?
 
 In theory, Shepherd (and its underlying components) will run on any operating system that supports Perl, as all scripts are currently written in Perl.
